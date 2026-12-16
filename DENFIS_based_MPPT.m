@@ -1,16 +1,16 @@
-# DENFIS MATLAB Version 16/12/2026
+%# DENFIS MATLAB Version 16/12/2026
 
 
 %% =====================FLOYD L. MABIALA=========================
 %% ===========+++++++++++DENFIS Model+++++++++++=================
-# Dynamic Evolving Neuro-Fuzzy Inference System (DENFIS) — MATLAB Class
+%# Dynamic Evolving Neuro-Fuzzy Inference System (DENFIS) — MATLAB Class
 
-An object-oriented MATLAB implementation of the **Dynamic Evolving Neuro-Fuzzy Inference System (DENFIS)**, developed as part of a PhD research project.
+%An object-oriented MATLAB implementation of the **Dynamic Evolving Neuro-Fuzzy Inference System (DENFIS)**, developed as part of a PhD research project. 
 
-## Key Features
-- **Online Rule Generation:** Dynamically creates fuzzy rules in real time as new data arrives.
-- **Rule Pruning:** Removes redundant or inactive rules using a **static distance threshold** parameter to keep the model compact.
-- **Simulink Integration:** Implemented in MATLAB/Simulink for a MPPT **DC-DC converter control system** in a **Wind Energy Conversion System (WECS)**.
+%## Key Features
+%- **Online Rule Generation:** Dynamically creates fuzzy rules in real time as new data arrives.
+%- **Rule Pruning:** Removes redundant or inactive rules using a **static distance threshold** parameter to keep the model compact.
+%- **Simulink Integration:** Implemented in MATLAB/Simulink for a MPPT **DC-DC converter control system** in a **Wind Energy Conversion System (WECS)**.
 
 
 classdef DENFISCL2 < handle
