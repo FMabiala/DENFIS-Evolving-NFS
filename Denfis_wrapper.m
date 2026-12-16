@@ -4,7 +4,9 @@
 %% ===========+++++++++++DENFIS Wrapper Function+++++++++++==================
 
 %#This is a MATLAB Wrapper Function of the Dynamic Evolving Neuro-Fuzzy Inference System (DENFIS)
-% This  Wrapper Function serves as a bridge between the DENFIS Class and the Call Block  in Simulink
+% This  Wrapper Function is a bridge between the DENFIS Class and the Call Block  in Simulink
+% This function serves as a MATLAB wrapper for the DENFIS class, providing a clean interface for Simulink integration. 
+% It includes functionality for both online learning and prediction.
 
 
 function [y_out, num_rules] = denfis_wrapper2(x, y_target, isTrain)
