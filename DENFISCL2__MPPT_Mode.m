@@ -8,7 +8,6 @@
 %#  In the present DENFIS algorithm, the Online Rule generation is used and
 %# The project was implemented in MATLAB/Simulink for a DC-DC Converter Control System 
 
-%# Dynamic Evolving Neuro-Fuzzy Inference System (DENFIS)
 %### MATLAB Class Implementation — Version 16 December 2026
 
 %{
@@ -19,16 +18,16 @@ prune fuzzy rules in response to incoming data.
 
 %{
 ### Key Features
-- **Online Rule Generation:** Dynamically generates fuzzy rules as new input samples are received.
-- **Dynamic Thresholding:** Adaptively regulates rule generation based on evolving data distributions.
-- **Rule Merging:** Identifies and combines overlapping or similar fuzzy rules to maintain a compact rule base.
-- **Rule Pruning:** Removes redundant or insignificant rules to control model complexity.
-- **Adaptive Neuro-Fuzzy Inference:** Supports evolving rule-based modelling for nonlinear and dynamic systems.
+- Online Rule Generation: Dynamically generates fuzzy rules as new input samples are received.
+- Dynamic Thresholding: Adaptively regulates rule generation based on evolving data distributions.
+- Rule Merging: Identifies and combines overlapping or similar fuzzy rules to maintain a compact rule base.
+- Rule Pruning: Removes redundant or insignificant rules to control model complexity.
+- Adaptive Neuro-Fuzzy Inference: Supports evolving rule-based modelling for nonlinear and dynamic systems.
 %}
 
 %{
 ### Application
-The algorithm was developed and implemented in **MATLAB/Simulink** as part of a DC–DC converter control system within my PhD research.
+The algorithm was developed and implemented in MATLAB/Simulink as part of a DC–DC converter control system within my PhD research.
 The implementation explores the application of evolving neuro-fuzzy intelligence to adaptive modelling and control of nonlinear power electronic systems.
 %}
 
